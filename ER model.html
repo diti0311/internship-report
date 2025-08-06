@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .entity {
+            border: 2px solid #333;
+            padding: 10px;
+            width: 250px;
+            text-align: center;
+            margin: 20px;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+        }
+        .line {
+            width: 80%;
+            margin: 0 auto;
+            height: 2px;
+            background-color: black;
+            position: relative;
+        }
+        .relation {
+            text-align: center;
+            margin: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">ER Diagram - Student Attendance Management System</h2>
+    <div class="container">
+        <div class="entity">
+            <strong>Student</strong><br>
+            Student_ID [PK]<br>
+            Name<br>
+            Roll_No<br>
+            Class
+        </div>
+        <div class="entity">
+            <strong>Attendance</strong><br>
+            Attendance_ID [PK]<br>
+            Date<br>
+            Status<br>
+            Student_ID [FK]
+        </div>
+        <div class="entity">
+            <strong>User</strong><br>
+            User_ID [PK]<br>
+            Username<br>
+            Password<br>
+            Role
+        </div>
+    </div>
+    <div class="relation">Student (1) → (M) Attendance | User (1) → (M) Student</div>
+</body>
+</html>
